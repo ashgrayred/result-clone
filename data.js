@@ -76,28 +76,7 @@ const student = {
         { code: "GG40229", name: "Borehole Geophysics", credits: 3, grade: "B", sem: 5 },
         { code: "GG39207", name: "Borehole Geophysics Lab", credits: 2, grade: "C", sem: 5 }
       ]
-    },
-
-    /* ================= SEMESTER 6 ================= */
-  6: {
-  subjects: [
-    { code: "GG31202", name: "Geophysical Inverse Theory", credits: 4, grade: "A", sem: 6 },
-
-    { code: "GG31204", name: "Gravity and Magnetic Methods of Prospecting", credits: 4, grade: "A", sem: 6 },
-
-    { code: "GG39210", name: "Gravity and Magnetic Methods of Prospecting (Lab)", credits: 2, grade: "B", sem: 6 },
-
-    { code: "GG30212", name: "Electromagnetic Methods of Prospecting", credits: 3, grade: "B", sem: 6 },
-
-    { code: "GG39208", name: "Electromagnetic Methods Laboratory", credits: 2, grade: "B", sem: 6 },
-
-    { code: "EX38202", name: "Field Geophysics I", credits: 3, grade: "A", sem: 6 },
-
-    { code: "AT60010", name: "Distributed Real-Time Systems", credits: 3, grade: "A", sem: 6 },
-
-    { code: "GG30220", name: "Pattern Recognition in Geophysics", credits: 3, grade: "B", sem: 6 }
-  ]
-}
+    }
 
   }
 };
